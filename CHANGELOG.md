@@ -12,6 +12,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 - Maven Central deployments are named after the artifact and its version, such as `function-agent-java 2.0.1`.
 - HANDBOOK: the agent request contract follows the software-handbook contract of 2026-11-18.
 - `bump-version.sh` stops on a `-SNAPSHOT` dependency.
+- `bump-version.sh` also moves `main` to the release (RELEASE.md).
 ## [2.0.0] - 2026-10-08
 
 ### Changed
