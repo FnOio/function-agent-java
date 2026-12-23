@@ -96,4 +96,6 @@ Some tests write files into the working directory (the repository root when run 
 
 Step-by-step instructions are in [RELEASE.md](RELEASE.md).
 
+Before it commits, `bump-version.sh` checks that no dependency is a `-SNAPSHOT`.
+
 `bump-version.sh` tags a release `v<version>`; a `testrelease-*` name is used as-is for the tag and gets no next `-SNAPSHOT`. The `release` Maven profile builds source and Javadoc jars, signs them with GPG, and publishes to Maven Central through `central-publishing-maven-plugin`; the shared CI template runs that deployment.

@@ -8,6 +8,7 @@ Step-by-step instructions for publishing a release. [HANDBOOK.md](HANDBOOK.md) (
 - bash (Git Bash on Windows), Maven, Java 21, and `changefrog` (`npm install -g changefrog`), which writes the version section of `CHANGELOG.md`.
 - Push access to `origin` (https://gitlab.ilabt.imec.be/KNoWS/fno/proc/function-component).
 - You are on `development`, up to date with `origin/development`, with a clean working tree.
+- The dependencies are releases, not `-SNAPSHOT`s: `bump-version.sh` stops otherwise.
 - The tests pass: `mvn verify`.
 - `## Unreleased` in `CHANGELOG.md` lists everything since the last release.
 - Pick the version `X.Y.Z` with [Semantic Versioning](https://semver.org/). `pom.xml` holds the next version as `<version>-SNAPSHOT`: release that version, or a higher minor or major version when the changelog has new features or breaking changes.
